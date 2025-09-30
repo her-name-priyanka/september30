@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday Priyankaaa💫</title>
+  <style>
+    @import url('https://fonts.cdnfonts.com/css/ica-rubrik-black');
+    @import url('https://fonts.cdnfonts.com/css/poppins');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: linear-gradient(135deg, #020024, #240b36, #020024);
+      font-family: 'Poppins', sans-serif;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      user-select: none;
+    }
+    .banner {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: visible;
+    }
+    
+    .main-heading {
+      position: absolute;
+      top: 50px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'ICA Rubrik', sans-serif;
+      font-size: 4rem;
+      color: #fff;
+      text-align: center;
+      z-index: 100;
+      white-space: nowrap;
+      text-shadow:
+        0 0 10px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(239, 0, 255, 0.5);
+    }
+
+    .gradient-text {
+      background: linear-gradient(
+        90deg,
+        #EF00FF, 
+        #622F8A, 
+        #00A2FF, 
+        #EF00FF  
+      );
+      background-size: 400% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientAnimation 10s linear infinite;
+      display: inline-block;
+    }
+
+    @keyframes gradientAnimation {
+      0% { background-position: 0% center; }
+      100% { background-position: 400% center; }
+    }
+
+    .big-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'ICA Rubrik', sans-serif;
+      font-size: 15rem;
+      color: #EF00FF;
+      opacity: 0.1;
+      user-select: none;
+      pointer-events: none;
+      white-space: nowrap;
+      text-shadow: 0 0 20px #EF00FF, 0 0 40px #EF00FF;
+      z-index: 1;
+    }
+
+    .wish {
+      position: absolute;
+      bottom: 20px;
+      right: 30px;
+      max-width: 280px;
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: #fff;
+      text-shadow: 0 0 5px rgba(239, 0, 255, 0.7), 0 0 10px rgba(239, 0, 255, 0.5);
+      user-select: none;
+      z-index: 10;
+      text-align: right;
+      font-family: 'Poppins', sans-serif;
+    }
+    .wish h2 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: #EF00FF;
+      text-shadow: 0 0 15px #EF00FF, 0 0 25px #EF00FF;
+    }
+    .slider {
+      position: relative;
+      width: 220px;
+      height: 320px;
+      transform-style: preserve-3d;
+      transform: perspective(1000px) rotateX(-16deg);
+      z-index: 5;
+      cursor: grab;
+    }
+    .item {
+      position: absolute;
+      inset: 0;
+      width: 220px;
+      height: 320px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      font-weight: 600;
+      font-size: 1.3rem;
+      text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+      user-select: none;
+      transition: transform 0.3s ease;
+      box-sizing: border-box;
+      z-index: 5;
+    }
+    .item:nth-child(1)  { transform: rotateY(calc((1 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(2)  { transform: rotateY(calc((2 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(3)  { transform: rotateY(calc((3 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(4)  { transform: rotateY(calc((4 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(5)  { transform: rotateY(calc((5 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(6)  { transform: rotateY(calc((6 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(7)  { transform: rotateY(calc((7 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(8)  { transform: rotateY(calc((8 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(9)  { transform: rotateY(calc((9 - 1) * 36deg)) translateZ(350px); }
+    .item:nth-child(10) { transform: rotateY(calc((10 - 1) * 36deg)) translateZ(350px); }
+    .item img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 15px rgba(239, 0, 255, 0.3);
+      pointer-events: none;
+    }
+    .item h3 { 
+      font-family: 'ICA Rubrik', sans-serif; 
+      font-size: 2rem; 
+      margin-bottom: 8px; 
+      color: #EF00FF; 
+      text-shadow: 0 0 10px rgba(239, 0, 255, 0.8); 
+    }
+    .item p { font-size: 1rem; color: #fff; text-shadow: 0 0 5px rgba(0, 0, 0, 0.8); }
+
+    .card-button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 18px;
+      background: rgba(239, 0, 255, 0.3);
+      color: #fff;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid rgba(239, 0, 255, 0.5);
+      transition: all 0.3s ease;
+      text-shadow: 0 0 5px rgba(0,0,0,0.4);
+    }
+    .card-button:hover {
+      background: rgba(239, 0, 255, 0.6);
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(239, 0, 255, 0.6);
+    }
+    
+    @media (max-width: 1024px) {
+      .main-heading { font-size: 3rem; top: 30px; }
+      .big-text { font-size: 8rem; }
+      .wish { max-width: 220px; font-size: 1rem; bottom: 15px; right: 20px; }
+      .wish h2 { font-size: 1.5rem; }
+      .slider { width: 160px; height: 240px; }
+      .item { width: 160px; height: 240px; font-size: 1rem; }
+      .item img { height: 120px; }
+      .item h3 { font-size: 1.6rem; }
+    }
+
+    @media (max-width: 600px) {
+      .main-heading { font-size: 2rem; top: 20px; }
+      .big-text { font-size: 5rem; }
+      .wish { max-width: 180px; font-size: 0.9rem; bottom: 10px; right: 15px; }
+      .wish h2 { font-size: 1.2rem; }
+      .slider { width: 120px; height: 180px; }
+      .item { width: 120px; height: 180px; font-size: 0.9rem; }
+      .item img { height: 90px; }
+      .item h3 { font-size: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner">
+    <h1 class="main-heading">Happy Birthday <span class="gradient-text">Priyankaaa💫</span></h1>
+    <div class="big-text">HAPPY BIRTHDAY</div>
+    <div class="wish">
+      <h2>Best Wishes!</h2>
+      <p>May your day be filled with joy, laughter, and unforgettable moments.</p>
+    </div>
+    <div class="slider">
+      <div class="item"><img src="./celebration.jpg" alt="Day 1" /><h3>Day 1</h3><p>Celebration begins</p><a href="https://alwaysyash03.github.io/september1/" class="card-button">Celebrateee</a></div>
+      <div class="item"><img src="./lantern.jpg" alt="Day 2" /><h3>Day 2</h3><p>Lantern Festival</p><a href="https://alwaysyash03.github.io/september2/" class="card-button">Start Festival</a></div>
+      <div class="item"><img src="./flower.jpg" alt="Day 3" /><h3>Day 3</h3><p>Wish and smile.</p><a href="https://alwaysyash03.github.io/september3/" class="card-button">Click Here</a></div>
+      <div class="item"><img src="./shooting star.jpg" alt="Day 4" /><h3>Day 4</h3><p>Sweet moments</p><a href="https://alwaysyash03.github.io/september4/" class="card-button">Wish</a></div>
+      <div class="item"><img src="./ny.jpg" alt="Day 5" /><h3>Day 5</h3><p>New York</p><a href="https://alwaysyash03.github.io/september5/" class="card-button">Welcome</a></div>
+      <div class="item"><img src="./songs.jpg" alt="Day 6" /><h3>Day 6</h3><p>Celebrate Moment.</p><a href="https://alwaysyash03.github.io/september6/" class="card-button">Musiccc</a></div>
+      <div class="item"><img src="./ysl.jpeg" alt="Day 7" /><h3>Day 7</h3><p>Luxury</p><a href="https://alwaysyash03.github.io/september7/" class="card-button">YSL</a></div>
+      <div class="item"><img src="./galaxies.jpg" alt="Day 8" /><h3>Day 8</h3><p>Galaxies</p><a href="https://alwaysyash03.github.io/september8/" class="card-button">Enter Here</a></div>
+      <div class="item"><img src="./fireflies.jpg" alt="Day 9" /><h3>Day 9</h3><p>Smiles and cheers.</p><a href="https://alwaysyash03.github.io/september9/" class="card-button">Beautiful Forest</a></div>
+      <div class="item"><img src="./disneyland.jpg" alt="Day 10" /><h3>Day 10</h3><p>DisneyLand</p><a href="https://alwaysyash03.github.io/september10/" class="card-button">Let's Gooo</a></div>
+    </div>
+  </div>
+  <script>
+    const slider = document.querySelector('.slider');
+    let isDown = false;
+    let startX;
+    let currentYRotation = 0;
+    let newYRotation = 0;
+    const buttons = document.querySelectorAll('.card-button');
+    buttons.forEach(button => {
+      button.addEventListener('mousedown', (event) => {
+        event.stopPropagation();
+      });
+      button.addEventListener('touchstart', (event) => {
+        event.stopPropagation();
+      });
+    });
+    const updateRotation = (x) => {
+      if (!isDown) return;
+      const walk = (x - startX) * 0.5;
+      newYRotation = currentYRotation + walk;
+      slider.style.transform = `perspective(1000px) rotateX(-16deg) rotateY(${newYRotation}deg)`;
+    };
+    slider.addEventListener('mousedown', (e) => {
+      isDown = true;
+      slider.style.cursor = 'grabbing';
+      startX = e.pageX;
+    });
+    window.addEventListener('mouseup', () => {
+      if (!isDown) return;
+      isDown = false;
+      slider.style.cursor = 'grab';
+      currentYRotation = newYRotation;
+    });
+    window.addEventListener('mousemove', (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      updateRotation(e.pageX);
+    });
+    slider.addEventListener('touchstart', (e) => {
+      isDown = true;
+      startX = e.touches[0].pageX;
+    }, { passive: false });
+    window.addEventListener('touchend', () => {
+      if (!isDown) return;
+      isDown = false;
+      currentYRotation = newYRotation;
+    });
+    window.addEventListener('touchmove', (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      updateRotation(e.touches[0].pageX);
+    }, { passive: false });
+  </script>
+</body>
+</html>
